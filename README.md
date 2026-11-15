@@ -37,7 +37,11 @@ As a Computer Science student and scholarship recipient, I’m constantly experi
   <img src="/images/php.svg" alt="PHP" width="50" height="50"/>
   <img src="/images/kotlin.svg" alt="Kotlin" width="50" height="50"/>
   <img src="/images/cpp.svg" alt="CPP" width="50" height="50"/>
-  <img src="/images/bootstrap.svg" alt="Bootstrap" width="50" height="50"/>
+  <img src="/images/java.svg" alt="Java" width="50" height="50"/>
+  <img src="/images/python.svg" alt="Python" width="50" height="50"/>
+  <img src="/images/mysql.svg" alt="MySQL" width="50" height="50"/>
+  <img src="/images/postgresql.svg" alt="PostgreSQL" width="50" height="50"/>
+  <img src="/images/snowflake.svg" alt="Snowflake" width="50" height="50"/>
   <img src="/images/tailwind.svg" alt="Tailwind" width="50" height="50"/>
   <img src="/images/laravel.svg" alt="Laravel" width="50" height="50"/>
   <img src="/images/figma.svg" alt="Figma" width="50" height="50"/>
