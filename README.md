@@ -1,61 +1,73 @@
-<img src="./images/computer.gif" width="100%"/>
+<img src="./images/hero-banner.png" alt="Twilight purple terrain silhouette under a quiet night sky" width="960" height="312" />
 
-# 🖖 Hey dev! Welcome to my profile <img align="right" src="https://komarev.com/ghpvc/?username=MaulidanFazri&style=flat-square&color=blueviolet">
+# Maulidan Fazri <img align="right" src="https://komarev.com/ghpvc/?username=MaulidanFazri&label=Profile+views&color=6d28d9&style=flat-square" alt="Profile views counter for MaulidanFazri" width="124" height="20" />
 
-I'm a Computer Science Student & Data Engineering Enthusiast!
+Hi, I'm Maulidan. I'm a Computer Science student and scholarship recipient from Indonesia, focusing on data engineering and database architecture.
 
-I've been diving into the tech world since 2022. While I started my journey in software engineering by exploring web and mobile app development, I eventually found my true calling behind the scenes: Data Engineering and Database Architecture.
+I started coding in 2022 with web and mobile projects, then realized I enjoy working on the data layer much more than building frontends. Designing clean relational schemas and writing clear SQL queries pulled me into database work. Right now, I'm sharpening those fundamentals while building fluency in Python, Linux, Docker, and data warehousing.
 
-What made me fall in love with the data world is the art of bringing order to complexity. For me, designing clean database schemas, optimizing complex SQL queries, and building reliable ETL/ELT pipelines feel like crafting the invisible backbone that powers modern applications. Transforming raw, scattered data into structured, scalable data warehouses is my version of blending logic with architectural precision.
+## Focus areas
 
-As a Computer Science student and scholarship recipient, I’m constantly experimenting with Linux environments, Docker containerization, and relational databases. My goal is to deepen my expertise in data infrastructure and database administration, building resilient systems that drive impactful decisions.
+| Area | What I work on |
+| --- | --- |
+| Relational databases | Designing clean schemas and writing structured SQL queries in PostgreSQL and MySQL |
+| Programming and design | Computer Science fundamentals in C++, version control with Git and GitHub, and UI prototyping in Figma |
+| Building foundations | Python scripting basics, Linux environments, Docker containers, and data warehousing concepts (taking early steps with Snowflake) |
 
-## 👨🏻‍💻 About me
+## Tech stack
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./images/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./images/stack-light.svg" />
+  <img alt="Tech stack blueprint. Core stack: SQL, PostgreSQL, MySQL, C++, Git and GitHub, Figma. Currently learning: Python, Linux, Docker, Snowflake." src="./images/stack-dark.svg" width="960" height="330" />
+</picture>
 
-<img src="./images/message.gif" width="300px" align="right">
+<details>
+<summary>View tech stack as plain text</summary>
 
-- 🌎 I'm from Indonesia
-- 👨🏻‍💻 Love programming and gaming
-- 🧠 Love sharing knowledge
-- 🌌 Passionate for astronomy
-- 📧 Reach me via maulidanfazri24@gmail.com
+- Core stack: SQL, PostgreSQL, MySQL, C++, Git and GitHub, Figma.
+- Currently learning: Python (scripting and data basics), Linux (shell and environments), Docker (container fundamentals), Snowflake (early exploration).
 
-<br>
-<br>
-<br>
-<br>
-<br>
+</details>
 
-## 💻 Tech stack
+## GitHub activity
 
-<p align="center">
-  <img src="/images/html5.svg" alt="HTML" width="50" height="50"/>
-  <img src="/images/css3.svg" alt="CSS" width="50" height="50"/>
-  <img src="/images/javascript.svg" alt="JavaScript" width="50" height="50"/>
-  <img src="/images/php.svg" alt="PHP" width="50" height="50"/>
-  <img src="/images/kotlin.svg" alt="Kotlin" width="50" height="50"/>
-  <img src="/images/cpp.svg" alt="CPP" width="50" height="50"/>
-  <img src="/images/java.svg" alt="Java" width="50" height="50"/>
-  <img src="/images/python.svg" alt="Python" width="50" height="50"/>
-  <img src="/images/mysql.svg" alt="MySQL" width="50" height="50"/>
-  <img src="/images/postgresql.svg" alt="PostgreSQL" width="50" height="50"/>
-  <img src="/images/snowflake.svg" alt="Snowflake" width="50" height="50"/>
-  <img src="/images/tailwind.svg" alt="Tailwind" width="50" height="50"/>
-  <img src="/images/laravel.svg" alt="Laravel" width="50" height="50"/>
-  <img src="/images/figma.svg" alt="Figma" width="50" height="50"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=MaulidanFazri&bg_color=11131C&color=A8B0C8&line=8B5CF6&point=F3F4F8&area=true&area_color=8B5CF6&hide_border=true&radius=12&custom_title=Contribution%20Activity" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=MaulidanFazri&bg_color=FAF9FC&color=4B4563&line=6D28D9&point=161326&area=true&area_color=A78BFA&hide_border=true&radius=12&custom_title=Contribution%20Activity" />
+  <img alt="GitHub contribution activity graph for MaulidanFazri" src="https://github-readme-activity-graph.vercel.app/graph?username=MaulidanFazri&bg_color=11131C&color=A8B0C8&line=8B5CF6&point=F3F4F8&area=true&area_color=8B5CF6&hide_border=true&radius=12&custom_title=Contribution%20Activity" width="960" height="320" />
+</picture>
+
+## Beyond code
+
+- Based in Indonesia.
+- I enjoy sharing what I learn with other students and developers.
+- Outside of coursework and databases, I spend time gaming and reading about astronomy.
 
 ---
 
-<p align="center" > 
-  <i>Thanks for passing by</i><br><br>
-  <i>Feel free to connect with me</i><br><br>
+Want to talk about databases, coursework, or a project?
+
+<p>
+  <a href="mailto:maulidanfazri24@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./images/connect-email-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./images/connect-email-light.svg" />
+      <img alt="Email maulidanfazri24@gmail.com" src="./images/connect-email-dark.svg" width="156" height="44" />
+    </picture>
+  </a>
   <a href="https://www.linkedin.com/in/maulidanfazri/">
-  <code><img alt="My linkedin" width="32" src="./images/linkedin.svg" /></code>
-</a>
-<a href="https://instagram.com/maulidann._">
-<code><img alt="My instagram" width="32" src="./images/instagram.svg" /></code>
-</a>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./images/connect-linkedin-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./images/connect-linkedin-light.svg" />
+      <img alt="Connect with Maulidan Fazri on LinkedIn" src="./images/connect-linkedin-dark.svg" width="156" height="44" />
+    </picture>
+  </a>
+  <a href="https://instagram.com/maulidann._">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./images/connect-instagram-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./images/connect-instagram-light.svg" />
+      <img alt="Follow Maulidan Fazri on Instagram" src="./images/connect-instagram-dark.svg" width="156" height="44" />
+    </picture>
+  </a>
 </p>

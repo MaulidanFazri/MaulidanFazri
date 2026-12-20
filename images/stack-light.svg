@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" role="img" aria-labelledby="stack-light-title stack-light-desc">
+  <title id="stack-light-title">Tech stack blueprint separating core tools and technologies currently being learned</title>
+  <desc id="stack-light-desc">Light mode architectural overview. Core stack: SQL, PostgreSQL, MySQL, C++, Git and GitHub, Figma. Currently learning: Python, Linux, Docker, and Snowflake.</desc>
+
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+
+      .rail-sweep {
+        stroke-dasharray: 570;
+        stroke-dashoffset: 570;
+        animation: drawRail 1.2s ease-out 0.2s forwards;
+      }
+
+      @keyframes drawRail {
+        to { stroke-dashoffset: 0; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .rail-sweep {
+          animation: none !important;
+          stroke-dashoffset: 0 !important;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="958" height="328" rx="16" fill="#FAF9FC" stroke="#DDD8EC" stroke-width="1.5" />
+
+  <!-- LEFT PANEL: CORE STACK -->
+  <rect x="28" y="30" width="9" height="9" rx="2.5" fill="#6D28D9" />
+  <text x="45" y="39" class="sans" font-size="15" font-weight="700" fill="#161326">Core stack</text>
+  <text x="598" y="39" class="mono" font-size="10.5" fill="#5B5475" text-anchor="end">comfortable &amp; hands-on</text>
+  <line x1="28" y1="49" x2="598" y2="49" stroke="#E3DFF0" stroke-width="1" />
+  <line class="rail-sweep" x1="28" y1="49" x2="598" y2="49" stroke="#8B5CF6" stroke-width="1" />
+
+  <!-- Row 1: SQL & PostgreSQL -->
+  <g>
+    <!-- SQL -->
+    <rect x="28" y="60" width="274" height="71" rx="10" fill="#FFFFFF" stroke="#D8D2E8" stroke-width="1.2" />
+    <rect x="42" y="75.5" width="40" height="40" rx="8" fill="#F2EEFF" stroke="#DDD4FA" stroke-width="1" />
+    <g stroke="#5B21B6" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="52" y="86.5" width="20" height="18" rx="2.5" />
+      <line x1="52" y1="92.5" x2="72" y2="92.5" />
+      <line x1="59" y1="92.5" x2="59" y2="104.5" />
+      <line x1="52" y1="98.5" x2="72" y2="98.5" />
+    </g>
+    <text x="96" y="91.5" class="sans" font-size="15" font-weight="700" fill="#161326">SQL</text>
+    <text x="96" y="110.5" class="sans" font-size="12" fill="#4B4563">Queries, joins, schema design</text>
+
+    <!-- PostgreSQL -->
+    <rect x="324" y="60" width="274" height="71" rx="10" fill="#FFFFFF" stroke="#D8D2E8" stroke-width="1.2" />
+    <rect x="338" y="75.5" width="40" height="40" rx="8" fill="#F2EEFF" stroke="#DDD4FA" stroke-width="1" />
+    <g stroke="#5B21B6" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="358" cy="88.5" rx="9" ry="3.5" />
+      <path d="M 349 88.5 L 349 102.5 A 9 3.5 0 0 0 367 102.5 L 367 88.5" />
+      <path d="M 349 95.5 A 9 3.5 0 0 0 367 95.5" />
+    </g>
+    <text x="392" y="91.5" class="sans" font-size="15" font-weight="700" fill="#161326">PostgreSQL</text>
+    <text x="392" y="110.5" class="sans" font-size="12" fill="#4B4563">Primary relational database</text>
+  </g>
+
+  <!-- Row 2: MySQL & C++ -->
+  <g>
+    <!-- MySQL -->
+    <rect x="28" y="145" width="274" height="71" rx="10" fill="#FFFFFF" stroke="#D8D2E8" stroke-width="1.2" />
+    <rect x="42" y="160.5" width="40" height="40" rx="8" fill="#F2EEFF" stroke="#DDD4FA" stroke-width="1" />
+    <g stroke="#5B21B6" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="51" y="170.5" width="10" height="8" rx="1.5" />
+      <rect x="63" y="182.5" width="10" height="8" rx="1.5" />
+      <path d="M 61 174.5 L 68 174.5 L 68 182.5" />
+      <path d="M 56 178.5 L 56 186.5 L 63 186.5" />
+    </g>
+    <text x="96" y="176.5" class="sans" font-size="15" font-weight="700" fill="#161326">MySQL</text>
+    <text x="96" y="195.5" class="sans" font-size="12" fill="#4B4563">Relational data storage</text>
+
+    <!-- C++ -->
+    <rect x="324" y="145" width="274" height="71" rx="10" fill="#FFFFFF" stroke="#D8D2E8" stroke-width="1.2" />
+    <rect x="338" y="160.5" width="40" height="40" rx="8" fill="#F2EEFF" stroke="#DDD4FA" stroke-width="1" />
+    <g stroke="#5B21B6" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(-2.5, 0)">
+      <path d="M 355 174.5 A 6.5 6.5 0 1 0 355 186.5" />
+      <line x1="359" y1="180.5" x2="365" y2="180.5" />
+      <line x1="362" y1="177.5" x2="362" y2="183.5" />
+      <line x1="367" y1="180.5" x2="372" y2="180.5" />
+      <line x1="369.5" y1="178" x2="369.5" y2="183" />
+    </g>
+    <text x="392" y="176.5" class="sans" font-size="15" font-weight="700" fill="#161326">C++</text>
+    <text x="392" y="195.5" class="sans" font-size="12" fill="#4B4563">CS fundamentals &amp; algorithms</text>
+  </g>
+
+  <!-- Row 3: Git & GitHub, Figma -->
+  <g>
+    <!-- Git & GitHub -->
+    <rect x="28" y="230" width="274" height="71" rx="10" fill="#FFFFFF" stroke="#D8D2E8" stroke-width="1.2" />
+    <rect x="42" y="245.5" width="40" height="40" rx="8" fill="#F2EEFF" stroke="#DDD4FA" stroke-width="1" />
+    <g stroke="#5B21B6" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="57" cy="258.5" r="2.5" />
+      <circle cx="57" cy="273.5" r="2.5" />
+      <circle cx="68" cy="263.5" r="2.5" />
+      <line x1="57" y1="261" x2="57" y2="271" />
+      <path d="M 68 266 C 68 270.5 61 270.5 57 271" />
+    </g>
+    <text x="96" y="261.5" class="sans" font-size="15" font-weight="700" fill="#161326">Git &amp; GitHub</text>
+    <text x="96" y="280.5" class="sans" font-size="12" fill="#4B4563">Version control &amp; workflow</text>
+
+    <!-- Figma -->
+    <rect x="324" y="230" width="274" height="71" rx="10" fill="#FFFFFF" stroke="#D8D2E8" stroke-width="1.2" />
+    <rect x="338" y="245.5" width="40" height="40" rx="8" fill="#F2EEFF" stroke="#DDD4FA" stroke-width="1" />
+    <g stroke="#5B21B6" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 358 255.5 H 354 A 3 3 0 0 0 354 261.5 H 358 Z" />
+      <path d="M 358 255.5 H 362 A 3 3 0 0 1 362 261.5 H 358 Z" />
+      <path d="M 358 261.5 H 354 A 3 3 0 0 0 354 267.5 H 358 Z" />
+      <circle cx="361" cy="264.5" r="3" />
+      <path d="M 358 267.5 H 354 A 3 3 0 1 0 358 270.5 Z" />
+    </g>
+    <text x="392" y="261.5" class="sans" font-size="15" font-weight="700" fill="#161326">Figma</text>
+    <text x="392" y="280.5" class="sans" font-size="12" fill="#4B4563">Interface design &amp; prototyping</text>
+  </g>
+
+  <!-- Vertical Separator -->
+  <line x1="622" y1="28" x2="622" y2="301" stroke="#E3DFF0" stroke-width="1" />
+
+  <!-- RIGHT PANEL: CURRENTLY LEARNING -->
+  <g>
+    <circle cx="651" cy="34.5" r="4" fill="none" stroke="#B45309" stroke-width="1.8" />
+    <text x="663" y="39" class="sans" font-size="15" font-weight="700" fill="#161326">Currently learning</text>
+    <text x="932" y="39" class="mono" font-size="10.5" fill="#5B5475" text-anchor="end">building depth</text>
+    <line x1="646" y1="49" x2="932" y2="49" stroke="#E3DFF0" stroke-width="1" />
+
+    <!-- Python -->
+    <rect x="646" y="60" width="286" height="51.5" rx="10" fill="#FFFFFF" stroke="#C7BFE0" stroke-width="1.2" stroke-dasharray="5 4" />
+    <rect x="658" y="71.75" width="28" height="28" rx="6" fill="#F4F1FA" />
+    <g stroke="#6D28D9" stroke-width="1.4" fill="none" stroke-linecap="round">
+      <rect x="665" y="77.75" width="9" height="7" rx="2" />
+      <rect x="670" y="86.75" width="9" height="7" rx="2" />
+    </g>
+    <text x="696" y="82.5" class="sans" font-size="13.5" font-weight="700" fill="#161326">Python</text>
+    <text x="696" y="99" class="sans" font-size="11.5" fill="#4B4563">Scripting &amp; data basics</text>
+    <rect x="869" y="75.75" width="51" height="20" rx="5" fill="#EDE9FE" />
+    <text x="894.5" y="89.25" class="mono" font-size="9" font-weight="700" fill="#4C1D95" text-anchor="middle">ACTIVE</text>
+
+    <!-- Linux -->
+    <rect x="646" y="123" width="286" height="51.5" rx="10" fill="#FFFFFF" stroke="#C7BFE0" stroke-width="1.2" stroke-dasharray="5 4" />
+    <rect x="658" y="134.75" width="28" height="28" rx="6" fill="#F4F1FA" />
+    <g stroke="#6D28D9" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="665,144.75 670,148.75 665,152.75" />
+      <line x1="673" y1="152.75" x2="679" y2="152.75" />
+    </g>
+    <text x="696" y="145.5" class="sans" font-size="13.5" font-weight="700" fill="#161326">Linux</text>
+    <text x="696" y="162" class="sans" font-size="11.5" fill="#4B4563">Shell &amp; environments</text>
+    <rect x="869" y="138.75" width="51" height="20" rx="5" fill="#EDE9FE" />
+    <text x="894.5" y="152.25" class="mono" font-size="9" font-weight="700" fill="#4C1D95" text-anchor="middle">ACTIVE</text>
+
+    <!-- Docker -->
+    <rect x="646" y="186" width="286" height="51.5" rx="10" fill="#FFFFFF" stroke="#C7BFE0" stroke-width="1.2" stroke-dasharray="5 4" />
+    <rect x="658" y="197.75" width="28" height="28" rx="6" fill="#F4F1FA" />
+    <g stroke="#6D28D9" stroke-width="1.35" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="665" y="208.75" width="4.5" height="4.5" />
+      <rect x="670" y="208.75" width="4.5" height="4.5" />
+      <rect x="675" y="208.75" width="4.5" height="4.5" />
+      <rect x="670" y="203.75" width="4.5" height="4.5" />
+      <line x1="664" y1="216.25" x2="680" y2="216.25" />
+    </g>
+    <text x="696" y="208.5" class="sans" font-size="13.5" font-weight="700" fill="#161326">Docker</text>
+    <text x="696" y="225" class="sans" font-size="11.5" fill="#4B4563">Container fundamentals</text>
+    <rect x="869" y="201.75" width="51" height="20" rx="5" fill="#EDE9FE" />
+    <text x="894.5" y="215.25" class="mono" font-size="9" font-weight="700" fill="#4C1D95" text-anchor="middle">ACTIVE</text>
+
+    <!-- Snowflake -->
+    <rect x="646" y="249.5" width="286" height="51.5" rx="10" fill="#FFFFFF" stroke="#D9C4A3" stroke-width="1.2" stroke-dasharray="5 4" />
+    <rect x="658" y="261.25" width="28" height="28" rx="6" fill="#FEF3C7" />
+    <g stroke="#92400E" stroke-width="1.4" fill="none" stroke-linecap="round">
+      <line x1="672" y1="267.75" x2="672" y2="282.75" />
+      <line x1="665.5" y1="271.5" x2="678.5" y2="279" />
+      <line x1="678.5" y1="271.5" x2="665.5" y2="279" />
+    </g>
+    <text x="696" y="272" class="sans" font-size="13.5" font-weight="700" fill="#161326">Snowflake</text>
+    <text x="696" y="288.5" class="sans" font-size="11.5" fill="#4B4563">Data warehouse basics</text>
+    <rect x="869" y="265.25" width="51" height="20" rx="5" fill="#FEF3C7" />
+    <text x="894.5" y="278.75" class="mono" font-size="9" font-weight="700" fill="#92400E" text-anchor="middle">EARLY</text>
+  </g>
+</svg>
