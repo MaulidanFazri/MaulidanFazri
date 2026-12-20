@@ -20,11 +20,6 @@ I started coding in 2022 with web and mobile projects, then realized I enjoy wor
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./images/tech/sql-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./images/tech/sql-light.svg" />
-    <img alt="SQL" title="SQL" src="./images/tech/sql-dark.svg" width="56" height="56" />
-  </picture>
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./images/tech/postgresql-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./images/tech/postgresql-light.svg" />
     <img alt="PostgreSQL" title="PostgreSQL" src="./images/tech/postgresql-dark.svg" width="56" height="56" />
