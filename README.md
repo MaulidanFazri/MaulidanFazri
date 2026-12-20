@@ -86,9 +86,9 @@ Building hands-on depth in Python, Linux, and Docker, while taking early steps w
 ## GitHub activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=MaulidanFazri&bg_color=11131C&color=A8B0C8&line=8B5CF6&point=F3F4F8&area=true&area_color=8B5CF6&hide_border=true&radius=12&custom_title=Contribution%20Activity" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=MaulidanFazri&bg_color=FAF9FC&color=4B4563&line=6D28D9&point=161326&area=true&area_color=A78BFA&hide_border=true&radius=12&custom_title=Contribution%20Activity" />
-  <img alt="GitHub contribution activity graph for MaulidanFazri" src="https://github-readme-activity-graph.vercel.app/graph?username=MaulidanFazri&bg_color=11131C&color=A8B0C8&line=8B5CF6&point=F3F4F8&area=true&area_color=8B5CF6&hide_border=true&radius=12&custom_title=Contribution%20Activity" width="960" height="320" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MaulidanFazri/MaulidanFazri/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MaulidanFazri/MaulidanFazri/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution graph for MaulidanFazri" src="https://raw.githubusercontent.com/MaulidanFazri/MaulidanFazri/output/github-contribution-grid-snake-dark.svg" width="880" height="192" />
 </picture>
 
 ## Beyond code
