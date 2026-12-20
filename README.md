@@ -1,4 +1,4 @@
-<img src="./images/hero-banner.png" alt="Twilight purple terrain silhouette under a quiet night sky" width="960" height="312" />
+<img src="./images/hero-banner.gif" alt="Animated twilight purple waves under a quiet night sky" width="960" height="312" />
 
 # Maulidan Fazri <img align="right" src="https://komarev.com/ghpvc/?username=MaulidanFazri&label=Profile+views&color=6d28d9&style=flat-square" alt="Profile views counter for MaulidanFazri" width="124" height="20" />
 
