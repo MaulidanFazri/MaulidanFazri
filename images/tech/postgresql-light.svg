@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 92" width="88" height="92" role="img" aria-label="PostgreSQL">
+  <title>PostgreSQL</title>
+  <rect x="1.25" y="1.25" width="85.5" height="89.5" rx="14" fill="#FFFFFF" stroke="#D8D1EC" stroke-width="1.3" />
+  <rect x="20" y="13" width="48" height="48" rx="11" fill="#F3EEFF" stroke="#DFD6FA" stroke-width="1" />
+  <g transform="translate(28, 21)">
+      <ellipse cx="16" cy="8.5" rx="10.5" ry="4" fill="none" stroke="#5B21B6" stroke-width="1.9" />
+      <path d="M 5.5 8.5 L 5.5 23.5 A 10.5 4 0 0 0 26.5 23.5 L 26.5 8.5" fill="none" stroke="#5B21B6" stroke-width="1.9" stroke-linejoin="round" />
+      <path d="M 5.5 16 A 10.5 4 0 0 0 26.5 16" fill="none" stroke="#5B21B6" stroke-width="1.6" stroke-opacity="0.8" />
+      <circle cx="22.5" cy="12.3" r="1.2" fill="#5B21B6" />
+      <circle cx="22.5" cy="19.8" r="1.2" fill="#5B21B6" />
+    
+  </g>
+  <text x="44" y="78" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#161326">PostgreSQL</text>
+</svg>

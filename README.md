@@ -16,19 +16,72 @@ I started coding in 2022 with web and mobile projects, then realized I enjoy wor
 
 ## Tech stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./images/stack-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./images/stack-light.svg" />
-  <img alt="Tech stack blueprint. Core stack: SQL, PostgreSQL, MySQL, C++, Git and GitHub, Figma. Currently learning: Python, Linux, Docker, Snowflake." src="./images/stack-dark.svg" width="960" height="330" />
-</picture>
+### Core
 
-<details>
-<summary>View tech stack as plain text</summary>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./images/tech/sql-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./images/tech/sql-light.svg" />
+    <img alt="SQL" title="SQL" src="./images/tech/sql-dark.svg" width="88" height="92" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./images/tech/postgresql-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./images/tech/postgresql-light.svg" />
+    <img alt="PostgreSQL" title="PostgreSQL" src="./images/tech/postgresql-dark.svg" width="88" height="92" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./images/tech/mysql-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./images/tech/mysql-light.svg" />
+    <img alt="MySQL" title="MySQL" src="./images/tech/mysql-dark.svg" width="88" height="92" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./images/tech/cpp-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./images/tech/cpp-light.svg" />
+    <img alt="C++" title="C++" src="./images/tech/cpp-dark.svg" width="88" height="92" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./images/tech/git-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./images/tech/git-light.svg" />
+    <img alt="Git" title="Git" src="./images/tech/git-dark.svg" width="88" height="92" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./images/tech/github-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./images/tech/github-light.svg" />
+    <img alt="GitHub" title="GitHub" src="./images/tech/github-dark.svg" width="88" height="92" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./images/tech/figma-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./images/tech/figma-light.svg" />
+    <img alt="Figma" title="Figma" src="./images/tech/figma-dark.svg" width="88" height="92" />
+  </picture>
+</p>
 
-- Core stack: SQL, PostgreSQL, MySQL, C++, Git and GitHub, Figma.
-- Currently learning: Python (scripting and data basics), Linux (shell and environments), Docker (container fundamentals), Snowflake (early exploration).
+### Currently learning
 
-</details>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./images/tech/python-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./images/tech/python-light.svg" />
+    <img alt="Python" title="Python" src="./images/tech/python-dark.svg" width="88" height="92" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./images/tech/linux-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./images/tech/linux-light.svg" />
+    <img alt="Linux" title="Linux" src="./images/tech/linux-dark.svg" width="88" height="92" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./images/tech/docker-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./images/tech/docker-light.svg" />
+    <img alt="Docker" title="Docker" src="./images/tech/docker-dark.svg" width="88" height="92" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./images/tech/snowflake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./images/tech/snowflake-light.svg" />
+    <img alt="Snowflake" title="Snowflake" src="./images/tech/snowflake-dark.svg" width="88" height="92" />
+  </picture>
+</p>
+
+Building hands-on depth in Python, Linux, and Docker, while taking early steps with Snowflake.
 
 ## GitHub activity
 

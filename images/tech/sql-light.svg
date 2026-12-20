@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 92" width="88" height="92" role="img" aria-label="SQL">
+  <title>SQL</title>
+  <rect x="1.25" y="1.25" width="85.5" height="89.5" rx="14" fill="#FFFFFF" stroke="#D8D1EC" stroke-width="1.3" />
+  <rect x="20" y="13" width="48" height="48" rx="11" fill="#F3EEFF" stroke="#DFD6FA" stroke-width="1" />
+  <g transform="translate(28, 21)">
+      <rect x="4" y="5" width="24" height="22" rx="3.5" fill="none" stroke="#5B21B6" stroke-width="1.9" />
+      <line x1="4" y1="12" x2="28" y2="12" stroke="#5B21B6" stroke-width="1.9" />
+      <line x1="4" y1="19.5" x2="28" y2="19.5" stroke="#5B21B6" stroke-width="1.5" stroke-opacity="0.7" />
+      <line x1="12.5" y1="12" x2="12.5" y2="27" stroke="#5B21B6" stroke-width="1.5" stroke-opacity="0.7" />
+      <circle cx="8" cy="8.5" r="1.1" fill="#5B21B6" />
+      <circle cx="12" cy="8.5" r="1.1" fill="#5B21B6" />
+    
+  </g>
+  <text x="44" y="78" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#161326">SQL</text>
+</svg>
